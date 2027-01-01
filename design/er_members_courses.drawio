@@ -1,0 +1,221 @@
+<mxfile host="Electron">
+  <diagram name="ER μελών και μαθημάτων" id="0">
+    <mxGraphModel dx="680" dy="595" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e0" edge="1" parent="1" source="per" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="isa">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="isa" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="mem">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="mem" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;shape=link;width=4;" target="has">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="has" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;shape=link;width=4;" target="prd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="prd" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;shape=link;width=4;" target="bel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="bel" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="cat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="mem" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="tea">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="tea" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="off">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="off" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;shape=link;width=4;" target="ofr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="ofr" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="cou">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="mem" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="sup">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="535" y="430" />
+              <mxPoint x="535" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="mem" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="sup">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="765" y="430" />
+              <mxPoint x="765" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="per" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="p1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="per" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="per" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="p3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="mem" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="m1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="mem" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="m2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="mem" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="m3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="prd" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="r1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="prd" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="r2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="cat" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="c1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="cat" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="off" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="o1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="off" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="o2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" edge="1" parent="1" source="cou" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="k1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" edge="1" parent="1" source="cou" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="k2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" edge="1" parent="1" source="cou" style="endArrow=none;html=1;rounded=0;strokeColor=#404040;" target="k3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="per" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F3864;fontStyle=1;fontSize=13;" value="ΠΡΟΣΩΠΟ" vertex="1">
+          <mxGeometry height="50" width="150" x="575" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="isa" parent="1" style="triangle;direction=north;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#5B3A73;verticalAlign=bottom;fontSize=13;" value="ISA" vertex="1">
+          <mxGeometry height="56" width="70" x="615" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="mem" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F3864;fontStyle=1;fontSize=13;" value="ΜΕΛΟΣ" vertex="1">
+          <mxGeometry height="50" width="150" x="575" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="has" parent="1" style="shape=rhombus;double=1;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#7F6000;fontSize=13;" value="έχει" vertex="1">
+          <mxGeometry height="70" width="120" x="345" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="prd" parent="1" style="shape=ext;double=1;margin=4;rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F3864;fontStyle=1;fontSize=13;" value="ΠΕΡΙΟΔΟΣ ΚΑΤΗΓΟΡΙΑΣ" vertex="1">
+          <mxGeometry height="54" width="170" x="85" y="323" as="geometry" />
+        </mxCell>
+        <mxCell id="bel" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#7F6000;fontSize=13;" value="ανήκει σε" vertex="1">
+          <mxGeometry height="70" width="130" x="105" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="cat" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F3864;fontStyle=1;fontSize=13;" value="ΚΑΤΗΓΟΡΙΑ" vertex="1">
+          <mxGeometry height="50" width="150" x="95" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="sup" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#7F6000;fontSize=13;" value="επιβλέπει" vertex="1">
+          <mxGeometry height="74" width="140" x="580" y="483" as="geometry" />
+        </mxCell>
+        <mxCell id="tea" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#7F6000;fontSize=13;" value="διδάσκει" vertex="1">
+          <mxGeometry height="70" width="130" x="840" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="off" parent="1" style="shape=ext;double=1;margin=4;rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F3864;fontStyle=1;fontSize=13;" value="ΠΡΟΣΦΟΡΑ ΜΑΘΗΜΑΤΟΣ" vertex="1">
+          <mxGeometry height="54" width="170" x="1055" y="323" as="geometry" />
+        </mxCell>
+        <mxCell id="ofr" parent="1" style="shape=rhombus;double=1;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#7F6000;fontSize=13;" value="προσφέρεται" vertex="1">
+          <mxGeometry height="74" width="150" x="1065" y="448" as="geometry" />
+        </mxCell>
+        <mxCell id="cou" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F3864;fontStyle=1;fontSize=13;" value="ΜΑΘΗΜΑ" vertex="1">
+          <mxGeometry height="50" width="150" x="1065" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="&lt;u&gt;κωδικός&lt;/u&gt;" vertex="1">
+          <mxGeometry height="42" width="130" x="365" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="όνομα" vertex="1">
+          <mxGeometry height="42" width="130" x="365" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="επώνυμο" vertex="1">
+          <mxGeometry height="42" width="130" x="805" y="89" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="e-mail" vertex="1">
+          <mxGeometry height="42" width="130" x="390" y="241" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="web page" vertex="1">
+          <mxGeometry height="42" width="130" x="785" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="short CV" vertex="1">
+          <mxGeometry height="42" width="130" x="815" y="254" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="&lt;span style=&quot;border-bottom:1px dashed #000&quot;&gt;έναρξη&lt;/span&gt;" vertex="1">
+          <mxGeometry height="42" width="130" x="20" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="λήξη" vertex="1">
+          <mxGeometry height="42" width="130" x="185" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="&lt;u&gt;κωδικός&lt;/u&gt;" vertex="1">
+          <mxGeometry height="42" width="130" x="15" y="694" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="όνομα" vertex="1">
+          <mxGeometry height="42" width="130" x="200" y="694" as="geometry" />
+        </mxCell>
+        <mxCell id="o1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="&lt;span style=&quot;border-bottom:1px dashed #000&quot;&gt;ακαδ. έτος&lt;/span&gt;" vertex="1">
+          <mxGeometry height="42" width="130" x="995" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="o2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="&lt;span style=&quot;border-bottom:1px dashed #000&quot;&gt;εξάμηνο&lt;/span&gt;" vertex="1">
+          <mxGeometry height="42" width="130" x="1160" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="k1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="&lt;u&gt;κωδικός&lt;/u&gt;" vertex="1">
+          <mxGeometry height="42" width="130" x="920" y="694" as="geometry" />
+        </mxCell>
+        <mxCell id="k2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="τίτλος" vertex="1">
+          <mxGeometry height="42" width="130" x="1075" y="714" as="geometry" />
+        </mxCell>
+        <mxCell id="k3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#595959;fontSize=13;" value="επίπεδο" vertex="1">
+          <mxGeometry height="42" width="130" x="1230" y="694" as="geometry" />
+        </mxCell>
+        <mxCell id="t0" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="170" x="445" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry height="20" width="170" x="215" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry height="20" width="170" x="103" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="170" x="103" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="t4" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;" value="M" vertex="1">
+          <mxGeometry height="20" width="170" x="690" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="t5" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry height="20" width="170" x="930" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="t6" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry height="20" width="170" x="1073" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="t7" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="170" x="1073" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="t8" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;" value="1 (επιβλέπων)" vertex="1">
+          <mxGeometry height="20" width="170" x="390" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="t9" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;" value="N (υποψ. διδάκτορας)" vertex="1">
+          <mxGeometry height="20" width="170" x="765" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="n0" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontColor=#595959;" value="Διπλό πλαίσιο: ασθενής οντότητα, με κλειδί που βασίζεται στην κύρια οντότητα" vertex="1">
+          <mxGeometry height="20" width="540" x="430" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontColor=#595959;" value="Διπλή γραμμή: υποχρεωτική συμμετοχή" vertex="1">
+          <mxGeometry height="20" width="540" x="430" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontColor=#595959;" value="Υπογράμμιση: κλειδί.&amp;nbsp;&lt;div&gt;Διακεκομμένη υπογράμμιση: μερικό κλειδί&lt;/div&gt;" vertex="1">
+          <mxGeometry height="26" width="540" x="430" y="694" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
